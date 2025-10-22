@@ -1,0 +1,8 @@
+[
+    {"type":"tram", "Number":4, "price":4, "currency":"PLN", "Stops":15 },
+    {"type":"tram", "Number":6, "price":8, "currency":"PLN", "Stops":12 },
+    {"type":"tram", "Number":8, "price":4, "currency":"PLN", "Stops":21 },
+    {"type":"bus", "Number":125, "price":5, "currency":"PLN", "Stops":20 },
+    {"type":"tram", "Number":20, "price":4, "currency":"PLN", "Stops":17 },
+    {"type":"bus", "Number":486, "price":10, "currency":"PLN", "Stops":30 }
+]

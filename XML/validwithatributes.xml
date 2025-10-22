@@ -1,0 +1,26 @@
+<Transport>
+    <vehicle>
+        <type electric="True" zone="A+B">Tram</type>
+        <number numeric_system="decimal" numerals="arabic" >4</number>
+        <stops total='True' accesible="all">20</stops>
+        <ticketPrice currency="PLN" duration="60 min">4</ticketPrice>
+    </vehicle>
+    <vehicle>
+        <type electric="False" zone="B">Bus</type>
+        <number numeric_system="decimal" numerals="arabic">456</number>
+        <stops total="True" accesible="all">15</stops>
+        <ticketPrice currency="PLN" duration="90 min">4.5</ticketPrice>
+    </vehicle>
+    <vehicle>
+        <type electric="True" zone="A">Tram</type>
+        <number numeric_system="decimal" numerals="arabic">6</number>
+        <stops total="True" accesible="all">12</stops>
+        <ticketPrice currency="PLN" duration="40 min">4</ticketPrice>
+    </vehicle>
+    <vehicle>
+        <type electric="True" zone="A+B+C" >Bus</type>
+        <number numeric_system="decimal" numerals="arabic">693</number>
+        <stops total="True" accesible="all">30</stops>
+        <ticketPrice  currency="PLN" duration="60 min">4.5</ticketPrice>
+    </vehicle>
+</Transport>

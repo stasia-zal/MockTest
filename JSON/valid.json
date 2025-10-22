@@ -1,0 +1,15 @@
+{
+    "type":"Tram",
+    "number":2,
+    "ticket-price":4.50,
+    "electrical":true,
+    "Stations":["Main","Center","Bronowice"],
+    "company":{
+        "name":"MPK",
+        "founded":1907
+    },
+    "monthly-pass":80,
+    "currency":"PLN"
+
+
+}
